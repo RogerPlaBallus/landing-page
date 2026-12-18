@@ -7,14 +7,14 @@ import blackCat from '../assets/PixelCats/cat 1 (64х64).png';
 const Projects = () => {
   const projectsList = [
     {
-      title: "Birthday to Hubble image NASA",
-      description: "Select your birthday and see the Hubble image of that day.",
+      title: "Tiananmen Square Benchmark",
+      description: "We asked the chinese LLM models and told gemini to rate the answers based on historical accuracy.",
       tech: ["TypeScript", "React", "Tailwind CSS"],
-      liveLink: "https://rogerplaballus.github.io/Birthday-to-Hubble-image-NASA/",
-      githubLink: "https://github.com/RogerPlaBallus/Birthday-to-Hubble-image-NASA"
+      liveLink: "https://rogerplaballus.github.io/tianmen-square-benchmark/",
+      githubLink: "https://github.com/RogerPlaBallus/tianmen-square-benchmark"
     },
      {
-      title: "Clients & Sales",
+      title: "Simple CRM",
       description: "Crud app to manage clients and sales.",
       tech: ["JavaScript", "Express", "SQLite"],
       liveLink: "https://clients-sales.vercel.app/",
@@ -51,7 +51,7 @@ const Projects = () => {
   ];
 
   return (
-    <section id="projects" className="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-t border-b border-[#00a85a]/12 scroll-mt-[80px]"> 
+    <section id="projects" className="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-t border-b border-[#00a85a]/12 scroll-mt-20">
       
       {/* Section Header - Editorial Style */}
       <div className="mb-16">

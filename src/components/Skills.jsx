@@ -47,7 +47,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-b border-[#00a85a]/12 scroll-mt-[80px]"> 
+    <section id="skills" className="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-b border-[#00a85a]/12 scroll-mt-20"> 
       
       {/* Section Header - Left Aligned with Accent Line */}
       <div className="mb-16 max-w-2xl">
